@@ -1,0 +1,6 @@
+fastapi[standard]>=0.115.0
+pydantic>=2.10.0
+sqlalchemy>=2.0.36
+python-dotenv>=1.0.1
+# Uncomment when switching DATABASE_URL to PostgreSQL:
+# psycopg[binary]>=3.2,<4.0
