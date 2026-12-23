@@ -143,7 +143,7 @@ Formats code using Prettier.
 
 1. **Landing Page (`/`):** Clean promotional and onboarding interface introducing the automated data lineage concept and capabilities.
 2. **Lineage Console (`/console`):** Interactive dashboard featuring data lineage mapping, node detail inspectors, flow graphs, and data pipeline diagnostics.
-3. **Built-in Error Reporting & Resilience:** Custom error capture utilities (`src/lib/error-capture.ts`, `src/lib/lovable-error-reporting.ts`) to log and inspect runtime issues seamlessly.
+3. **Built-in Error Reporting & Resilience:** Custom error capture utilities (`src/lib/error-capture.ts`) to log and inspect runtime issues seamlessly.
 4. **Fully Responsive Design:** Responsive navigation drawers and sidebars built for seamless switching between desktop and mobile displays.
 
 ---
